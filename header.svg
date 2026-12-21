@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196">
+<rect width="960" height="196" rx="16" fill="#0c1829"/>
+<g fill="none" stroke-width="2">
+<path stroke="#344964" d="M580 0v196m60 0V0m60 0v196m60 0V0m60 0v196m60 0V0M550 38h410M550 98h410M550 158h410"/>
+<path stroke="#55e7cc" stroke-width="5" d="M580 158h60l120-120h200"/>
+<path stroke="#aaa2ff" stroke-width="5" d="M580 38h60l120 120h60l60-60h80"/>
+<g stroke="white" fill="#0c1829" stroke-width="4"><circle cx="640" cy="38" r="9"/><circle cx="700" cy="98" r="9"/><circle cx="820" cy="158" r="9"/><circle cx="880" cy="38" r="9"/></g></g>
+<text x="42" y="52" fill="#55e7cc" font-family="monospace" font-size="19" letter-spacing="3">@THZ081</text>
+<text x="39" y="116" fill="white" font-family="sans-serif" font-size="54" font-weight="700">Tacyo Henrique</text>
+<text x="42" y="158" fill="#cfdaf4" font-family="sans-serif" font-size="21">Full Stack Developer  /  DevOps  /  DevSecOps</text></svg>
