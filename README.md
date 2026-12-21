@@ -1,4 +1,4 @@
-# Tacyo Henrique
+# ![Tacyo Henrique — Full Stack Development, DevOps and Applied AI](circuitos-github.png)
 
 **Full Stack Developer · DevOps & DevSecOps · Generative AI**
 
