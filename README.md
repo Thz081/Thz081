@@ -36,7 +36,7 @@ I worked on two editions of this sports competition platform. Organizers manage 
 
 I studied **Systems Development** at ETE Advogado José David Gil Rodrigues as part of Brazil’s technical high school program. I also pursued **DevOps** training through FAP at Aponti, in partnership with Softex and MCTI, covering CI/CD and DevSecOps.
 
-- **2026 · Espaço Cria** — My main project as a scholarship recipient was ETE Conectada. I also helped develop a conveyor system for inventory tracking.
+- **2026 · Espaço Cria** — My main project as a scholarship recipient was ETE Conectada. I also helped develop a conveyor system for inventory tracking with RFID.
 - **2025 · FACEPE / Mediotec** — I worked on the backend of [Semáforo Sensorial](https://github.com/Thz081/PROJETO-SEMAFORO), a visual noise indicator designed to support students with sensory sensitivities.
 
 ## Tech stack
